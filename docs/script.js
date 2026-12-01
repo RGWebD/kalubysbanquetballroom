@@ -44,7 +44,7 @@ const tl=$('.dc-lines');
 if(tl){const tabs=$$('[role=tab]',tl);let auto=!RM,timer;
   const sel=(t,focus)=>{tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;const p=document.getElementById(x.getAttribute('aria-controls'));p.hidden=!on;if(on)$$('img',p).forEach(i=>i.loading='eager')});if(focus)t.focus()};
   const stop=()=>{auto=false;clearInterval(timer)};
-  tabs.forEach((t,i)=>{t.addEventListener('click',()=>{stop();sel(t)});t.addEventListener('keydown',e=>{let j=null;
+  tabs.forEach((t,i)=>{t.addEventListener('click',()=>{stop();sel(t);if(innerWidth<=900){const p=document.getElementById(t.getAttribute('aria-controls'));const r=p.getBoundingClientRect();if(r.top>innerHeight*.6||r.bottom<0)p.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})}});t.addEventListener('keydown',e=>{let j=null;
     if(e.key==='ArrowDown'||e.key==='ArrowRight')j=(i+1)%tabs.length;else if(e.key==='ArrowUp'||e.key==='ArrowLeft')j=(i-1+tabs.length)%tabs.length;else if(e.key==='Home')j=0;else if(e.key==='End')j=tabs.length-1;
     if(j!==null){e.preventDefault();stop();sel(tabs[j],true)}})});
   setTimeout(()=>$$('.dc-panel img').forEach(i=>i.loading='eager'),1500);
