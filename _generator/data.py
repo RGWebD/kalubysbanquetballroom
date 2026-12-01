@@ -48,16 +48,12 @@ RESOURCES=[ # group, items (name, text, img or None)
    ('Wedding décor','Traditional ceremony seating, a white aisle runner and beautiful draping to set the tone for your ceremony.','aisle'),
    ('Sweetheart & VIP tables','Specialty tables fully decorated for the bride and groom, or for your guests of honor.','sweetheart'),
  ]),
- ('Food & drink',[
+ ('Dining, music & memories',[
    ('Our catering or yours','Bring in your own caterer, or let us provide full-service catering and handle everything, from place settings to bartending.','buffet-pastries'),
- ]),
- ('Music & dancing',[
    ('DJ & MC','Access to our list of DJs and MCs who will mix your music on our sound system and light effects.',None),
    ('Laser lights','A nightclub atmosphere with our laser lights, free with every rental.','laser-floor'),
    ('Dance hosts','Our hosts make sure every guest has a great time and gets out on the floor.',None),
    ('Dance choreography','Surprise your guests with a special dance created to the music of your choice. A favorite with wedding couples.',None),
- ]),
- ('Photos',[
    ('Photography','We can recommend an array of photographers to capture every moment of your event.',None),
  ]),
 ]
